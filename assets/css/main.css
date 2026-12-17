@@ -2344,6 +2344,7 @@ input, select, textarea {
 		#footer .button {
 			background-color: #4C1512;
 			color: #F5F0E9;
+			border: 1.5 px solid #F5F0E9;
 			box-shadow: inset 0px 0px 2px 0px rgba(255, 255, 255, 0.5);
 		}
 
